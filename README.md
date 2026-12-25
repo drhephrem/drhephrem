@@ -6,7 +6,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--2731--2744-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-2731-2744)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=2GfX1AUAAAAJ&hl=en)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Ephrem-Habyarimana)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ephrem-habyarimana)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ephrem-habyarimana-64414685)
 [![Email](https://img.shields.io/badge/Email-ICRISAT-D14836?style=flat-square&logo=minutemailer&logoColor=white)](mailto:Ephrem.Habyarimana@icrisat.org)
 
 ### Research & Computational Focus
